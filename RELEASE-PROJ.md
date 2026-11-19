@@ -1,4 +1,3 @@
-
 # Introduction
 
 This repo is a fork from https://github.com/jaegertracing/jaeger and add extra otel plugin.
@@ -22,6 +21,8 @@ go get github.com/open-telemetry/opentelemetry-collector-contrib/receiver/skywal
 3. checkout a new branch from **insight-main** and named it **upgrade-to-v2.7.0**(any words you like)
 4. merge the target branch(v2.7.0) to upgrade-to-v2.7.0 branch
 5. create a PR to merge this upgrade to **insight-main** branch
+6. After the PR is merged, create a new tag from the merged insight-main commit and publish a Release.
+7. Manually run Publish release Openinsight-proj using the newly published tag.
 
 
 ### Notice
