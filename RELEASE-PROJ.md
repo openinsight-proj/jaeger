@@ -4,14 +4,15 @@ This repo is a fork from https://github.com/jaegertracing/jaeger and add extra o
 
 Below is the added plugin:
 ```shell
-go get github.com/open-telemetry/opentelemetry-collector-contrib/connector/servicegraphconnector@v0.127.0
-go get github.com/open-telemetry/opentelemetry-collector-contrib/exporter/loadbalancingexporter@v0.127.0
-go get github.com/open-telemetry/opentelemetry-collector-contrib/exporter/prometheusremotewriteexporter@v0.127.0
-go get github.com/open-telemetry/opentelemetry-collector-contrib/exporter/sumologicexporter@v0.127.0
-go get github.com/open-telemetry/opentelemetry-collector-contrib/processor/probabilisticsamplerprocessor@v0.127.0
-go get github.com/open-telemetry/opentelemetry-collector-contrib/processor/transformprocessor@v0.127.0
-go get github.com/open-telemetry/opentelemetry-collector-contrib/receiver/fluentforwardreceiver@v0.127.0
-go get github.com/open-telemetry/opentelemetry-collector-contrib/receiver/skywalkingreceiver@v0.127.0
+go get github.com/open-telemetry/opentelemetry-collector-contrib/connector/servicegraphconnector@v0.162.0
+go get github.com/open-telemetry/opentelemetry-collector-contrib/exporter/elasticsearchexporter@v0.162.0
+go get github.com/open-telemetry/opentelemetry-collector-contrib/exporter/loadbalancingexporter@v0.162.0
+go get github.com/open-telemetry/opentelemetry-collector-contrib/exporter/prometheusremotewriteexporter@v0.162.0
+go get github.com/open-telemetry/opentelemetry-collector-contrib/exporter/sumologicexporter@v0.162.0
+go get github.com/open-telemetry/opentelemetry-collector-contrib/processor/probabilisticsamplerprocessor@v0.162.0
+go get github.com/open-telemetry/opentelemetry-collector-contrib/processor/transformprocessor@v0.162.0
+go get github.com/open-telemetry/opentelemetry-collector-contrib/receiver/fluentforwardreceiver@v0.162.0
+go get github.com/open-telemetry/opentelemetry-collector-contrib/receiver/skywalkingreceiver@v0.162.0
 ```
 
 ## Sync fork step-to-step

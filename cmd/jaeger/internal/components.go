@@ -131,7 +131,6 @@ func (b builders) build() (otelcol.Factories, error) {
 		loadbalancingexporter.NewFactory(),
 		prometheusremotewriteexporter.NewFactory(),
 		sumologicexporter.NewFactory(),
-		// elasticsearch.NewFactory(),
 	)
 	if err != nil {
 		return otelcol.Factories{}, err
